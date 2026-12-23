@@ -1,0 +1,6 @@
+/dist/
+/run/
+/agentbus
+*.exe
+agentbus.json
+agentbus.log*
