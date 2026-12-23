@@ -235,7 +235,7 @@ go build -o agentbus ./src
 
 On Windows: `go build -o agentbus.exe ./src`. The tests: `go test ./...`.
 
-The builds for all systems: `CGO_ENABLED=0 GOOS=<os> GOARCH=<arch> go build -trimpath -ldflags "-s -w" -o dist/<name> ./src` for windows/amd64, linux/amd64, linux/arm64, darwin/arm64, darwin/amd64.
+The builds for all systems go to `dist/` with `scripts/build.sh` on Linux and macOS, or `scripts\build.cmd` on Windows.
 
 ## Contributing
 
